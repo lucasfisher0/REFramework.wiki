@@ -1,4 +1,3 @@
-# #FreeTheThumbsticks
 Start SteamVR. You don't need to wear your headset.
 
 Go to: [http://localhost:27062/dashboard/controllerbinding.html](http://localhost:27062/dashboard/controllerbinding.html)
